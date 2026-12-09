@@ -30,15 +30,34 @@ Gua_Faria_examepdw/
 ├── sobre.html
 ├── servicos.html
 ├── contacto.html
+├── README.md
 ├── css/
 │   └── estilo.css
 ├── js/
 │   └── script.js
-├── img/
-│   ├── perfil.jpg
-│   ├── tecnologia.png
-│   └── web.svg
-└── README.md
+└── img/
+    ├── Logo GuaTech em Ouro e Preto.png
+    ├── Oficina GuaTech de Reparacao de Eletronica.png
+    ├── WhatsApp_icon.png
+    ├── configuracao de wifi ou de internet.png
+    ├── desktop.jpeg
+    ├── diagnostico.png
+    ├── disco ssd ou Hd.jpeg
+    ├── garantia de servico.jpeg
+    ├── gmail.png
+    ├── limpeza.png
+    ├── localizacao.jpeg
+    ├── localizacao.png
+    ├── manutencao.jpeg
+    ├── memoria ram.jpeg
+    ├── perfil.jpg
+    ├── portatil.jpeg
+    ├── qualidade_das-pecas.jpg
+    ├── recuperacao de arquivos.jpeg
+    ├── relogio.png
+    ├── remocao de malware.jpeg
+    ├── troca de tela.jpeg
+    └── win ou linux.jpeg
 ```
 
 ---
@@ -80,7 +99,7 @@ Gua_Faria_examepdw/
 1. Descarregue ou clone este repositório.
 2. Abra o ficheiro `index.html` num navegador moderno (Chrome, Firefox, Edge…).
 3. Navegue pelas páginas através do menu.
-
+4. Use o botão 🌙 / ☀️ no header para alternar entre tema escuro e tema claro.
 ---
 
 ## Autor
