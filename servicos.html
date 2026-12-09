@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços | GuaTech - Reparação de Equipamentos</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="img/Logo GuaTech em Ouro e Preto.png" alt="Logótipo GuaTech - Faria Fernando Gua">
+                <span>Gua</span>Tech
+            </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <nav class="nav" id="nav-menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="servicos.html" class="active">Serviços</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="secao">
+            <div class="container">
+                <div class="secao-titulo">
+                    <h2>Os Nossos Serviços</h2>
+                    <p>Selecione os serviços que necessita e monte o seu orçamento estimado. Os preços são orientativos e podem variar após diagnóstico.</p>
+                </div>
+
+                <!-- Filtros -->
+                <div class="servicos-filtro">
+                    <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+                    <button class="filtro-btn" data-filtro="hardware">Hardware</button>
+                    <button class="filtro-btn" data-filtro="software">Software</button>
+                    <button class="filtro-btn" data-filtro="redes">Redes</button>
+                    <button class="filtro-btn" data-filtro="manutencao">Manutenção</button>
+                </div>
+
+                <div class="servicos-layout">
+                    <!-- Lista de serviços -->
+                    <div class="cards-grid" id="lista-servicos">
+                        <article class="card servico-card" data-categoria="hardware" data-preco="1500">
+                            <div class="card-icone"><img src="img/diagnostico.png" alt="Diagnóstico Geral de PC"></div>
+                            <h3>Diagnóstico Geral de PC</h3>
+                            <p>Análise completa de hardware e software para identificar a causa do problema.</p>
+                            <p class="preco">a partir de 1.500 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="hardware" data-preco="2500">
+                            <div class="card-icone"><img src="img/disco ssd ou Hd.jpeg" alt="Substituição de Disco / SSD"></div>
+                            <h3>Substituição de Disco / SSD</h3>
+                            <p>Instalação de novo disco rígido ou SSD com clonagem de dados (quando possível).</p>
+                            <p class="preco">a partir de 2.500 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="hardware" data-preco="1800">
+                            <div class="card-icone"><img src="img/memoria ram.jpeg" alt="Upgrade de Memória RAM"></div>
+                            <h3>Upgrade de Memória RAM</h3>
+                            <p>Aumento de memória RAM para melhorar o desempenho do computador ou portátil.</p>
+                            <p class="preco">a partir de 1.800 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="hardware" data-preco="3500">
+                            <div class="card-icone"><img src="img/troca de tela.jpeg" alt=""></div>
+                            <h3>Reparação de Ecrã de Portátil</h3>
+                            <p>Substituição de painel LCD/LED de portáteis (preço varia conforme modelo).</p>
+                            <p class="preco">a partir de 3.500 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="software" data-preco="2000">
+                            <div class="card-icone"><img src="img/win ou linux.jpeg" alt="Instalação de Sistema Operativo"></div>
+                            <h3>Instalação de Sistema Operativo</h3>
+                            <p>Instalação limpa de Windows ou Linux, drivers e atualizações essenciais.</p>
+                            <p class="preco">a partir de 2.000 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="software" data-preco="1200">
+                            <div class="card-icone"><img src="img/remocao de malware.jpeg" alt="Remoção de Vírus e Malware"></div>
+                            <h3>Remoção de Vírus e Malware</h3>
+                            <p>Limpeza completa de vírus, adware e otimização do sistema após infecção.</p>
+                            <p class="preco">a partir de 1.200 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="redes" data-preco="1500">
+                            <div class="card-icone"><img src="img/configuracao de wifi ou de internet.png" alt="Configuração de Rede / Wi-Fi"></div>
+                            <h3>Configuração de Rede / Wi-Fi</h3>
+                            <p>Configuração de routers, repetidores e resolução de problemas de conectividade.</p>
+                            <p class="preco">a partir de 1.500 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="manutencao" data-preco="1000">
+                            <div class="card-icone"><img src="img/limpeza.png" alt="Limpeza e Manutenção Preventiva"></div>
+                            <h3>Limpeza e Manutenção Preventiva</h3>
+                            <p>Limpeza interna de pó, substituição de pasta térmica e verificação geral.</p>
+                            <p class="preco">a partir de 1.000 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="hardware" data-preco="2200">
+                            <div class="card-icone"><img src="img/manutencao.jpeg" alt="Reparação de Impressoras"></div>
+                            <h3>Reparação de Impressoras</h3>
+                            <p>Diagnóstico e reparação de impressoras a jato de tinta e laser (modelos comuns).</p>
+                            <p class="preco">a partir de 2.200 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+
+                        <article class="card servico-card" data-categoria="manutencao" data-preco="800">
+                            <div class="card-icone"><img src="img/recuperacao de arquivos.jpeg" alt="Recuperação de Dados Básica"></div>
+                            <h3>Recuperação de Dados Básica</h3>
+                            <p>Tentativa de recuperação de ficheiros de discos e pen drives com problemas lógicos.</p>
+                            <p class="preco">a partir de 800 MZN</p>
+                            <button class="btn btn-primario btn-adicionar">+ Adicionar</button>
+                        </article>
+                    </div>
+
+                    <!-- Caixa de orçamento (funcionalidade do cenário) -->
+                    <aside class="orcamento-box">
+                        <h3>Orçamento Estimado</h3>
+                        <ul class="orcamento-lista" id="orcamento-lista">
+                            <li class="orcamento-vazio">Nenhum serviço adicionado</li>
+                        </ul>
+                        <div class="orcamento-total">
+                            Total: <span id="orcamento-total">0 MZN</span>
+                        </div>
+                        <p class="nota-orcamento">
+                            Valores orientativos. O preço final depende do diagnóstico e das peças necessárias.
+                        </p>
+                        <a href="contacto.html" class="btn btn-primario btn-full">Solicitar este orçamento</a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nota -->
+        <section class="secao pt-0">
+            <div class="container">
+                <div class="card texto-centro">
+                    <h3>Não encontrou o que procura?</h3>
+                    <p class="nota-contacto">
+                        Contacte-nos com a descrição do problema. Fazemos diagnóstico gratuito e apresentamos uma proposta personalizada.
+                    </p>
+                    <a href="contacto.html" class="btn btn-secundario">Falar connosco</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>GuaTech</h3>
+                <p>Oficina de reparação e manutenção de equipamentos informáticos em Beira, Moçambique.</p>
+                <p class="mt-075">Proprietário: Faria Fernando Gua Joaquim</p>
+            </div>
+            <div>
+                <h3>Links</h3>
+                <p><a href="index.html">Início</a></p>
+                <p><a href="sobre.html">Sobre nós</a></p>
+                <p><a href="servicos.html">Serviços</a></p>
+                <p><a href="contacto.html">Contacto</a></p>
+            </div>
+            <div>
+                <h3>Contactos</h3>
+                <p>Email: <a href="mailto:fariafernandoguajoaquim@gmail.com">fariafernandoguajoaquim@gmail.com</a></p>
+                <p>Telefone / WhatsApp: 868061707</p>
+                <p>Beira, Moçambique</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="ano-atual">2026</span> GuaTech — Faria Fernando Gua Joaquim. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
