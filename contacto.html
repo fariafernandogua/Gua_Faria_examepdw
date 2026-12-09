@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | GuaTech - Oficina de Informática</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="img/Logo GuaTech em Ouro e Preto.png" alt="Logótipo GuaTech - Faria Fernando Gua">
+                <span>Gua</span>Tech
+            </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            <nav class="nav" id="nav-menu" aria-label="Menu principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="contacto.html" class="active">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="secao">
+            <div class="container">
+                <div class="secao-titulo">
+                    <h2>Contacte-nos</h2>
+                    <p>Envie a sua mensagem ou peça um orçamento. Respondemos o mais rápido possível.</p>
+                </div>
+
+                <div class="contacto-grid">
+                    <!-- Informações de contacto -->
+                    <div class="info-contacto">
+                        <div class="info-item">
+                            <div class="icone"><img src="img/gmail.png" alt="Email"></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:fariafernandoguajoaquim@gmail.com">fariafernandoguajoaquim@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icone"><img src="img/WhatsApp_icon.png" alt="WhatsApp"></div>
+                            <div>
+                                <h4>Telefone / WhatsApp</h4>
+                                <p><a href="tel:+258868061707">868 061 707</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icone"><img src="img/localizacao.png" alt="Localização"></div>
+                            <div>
+                                <h4>Localização</h4>
+                                <p>Beira, Moçambique</p>
+                                <p class="texto-pequeno">Atendimento presencial mediante marcação</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icone"><img src="img/relogio.png" alt="Horário"></div>
+                            <div>
+                                <h4>Horário</h4>
+                                <p>Segunda a Sexta: 08h00 – 17h00</p>
+                                <p>Sábado: 08h00 – 12h00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulário com 6+ campos de tipos diferentes -->
+                    <div class="formulario">
+                        <div id="form-mensagem" class="form-mensagem"></div>
+
+                        <form id="form-contacto" action="#" method="post" novalidate>
+                            <!-- 1. Text -->
+                            <div class="form-grupo">
+                                <label for="nome">Nome completo <span class="obrigatorio">*</span></label>
+                                <input type="text" id="nome" name="nome" placeholder="O seu nome" required>
+                                <span class="mensagem-erro"></span>
+                            </div>
+
+                            <div class="form-row">
+                                <!-- 2. Email -->
+                                <div class="form-grupo">
+                                    <label for="email">Email <span class="obrigatorio">*</span></label>
+                                    <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                                    <span class="mensagem-erro"></span>
+                                </div>
+
+                                <!-- 3. Tel -->
+                                <div class="form-grupo">
+                                    <label for="telefone">Telefone (9 dígitos) <span class="obrigatorio">*</span></label>
+                                    <input type="tel" id="telefone" name="telefone" placeholder="8XXXXXXXX" maxlength="9" required>
+                                    <span class="mensagem-erro"></span>
+                                </div>
+                            </div>
+
+                            <!-- 4. Select -->
+                            <div class="form-grupo">
+                                <label for="assunto">Assunto <span class="obrigatorio">*</span></label>
+                                <select id="assunto" name="assunto" required>
+                                    <option value="">— Selecione —</option>
+                                    <option value="orcamento">Pedido de orçamento</option>
+                                    <option value="reparacao">Reparação de equipamento</option>
+                                    <option value="reparacao-urgente">Reparação urgente</option>
+                                    <option value="manutencao">Manutenção preventiva</option>
+                                    <option value="duvida">Dúvida geral</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                                <span class="mensagem-erro"></span>
+                            </div>
+
+                            <!-- 5. Date -->
+                            <div class="form-grupo">
+                                <label for="data">Data preferida de contacto / entrega</label>
+                                <input type="date" id="data" name="data">
+                                <span class="mensagem-erro"></span>
+                            </div>
+
+                            <!-- 6. Textarea -->
+                            <div class="form-grupo">
+                                <label for="mensagem">Mensagem / Descrição do problema <span class="obrigatorio">*</span></label>
+                                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva o problema do equipamento ou a sua necessidade..." required></textarea>
+                                <span class="mensagem-erro"></span>
+                            </div>
+
+                            <!-- Checkbox (extra) -->
+                            <div class="form-grupo">
+                                <div class="checkbox-grupo">
+                                    <input type="checkbox" id="urgente" name="urgente" value="sim">
+                                    <label for="urgente" class="mb-0">Marcar como urgente</label>
+                                </div>
+                            </div>
+
+                            <!-- Number (extra para cumprir variedade) -->
+                            <div class="form-grupo">
+                                <label for="quantidade">N.º de equipamentos (se aplicável)</label>
+                                <input type="number" id="quantidade" name="quantidade" min="1" max="20" placeholder="1">
+                            </div>
+
+                            <button type="submit" class="btn btn-primario btn-full">Enviar mensagem</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>GuaTech</h3>
+                <p>Oficina de reparação e manutenção de equipamentos informáticos em Beira, Moçambique.</p>
+                <p class="mt-075">Proprietário: Faria Fernando Gua Joaquim</p>
+            </div>
+            <div>
+                <h3>Links</h3>
+                <p><a href="index.html">Início</a></p>
+                <p><a href="sobre.html">Sobre nós</a></p>
+                <p><a href="servicos.html">Serviços</a></p>
+                <p><a href="contacto.html">Contacto</a></p>
+            </div>
+            <div>
+                <h3>Contactos</h3>
+                <p>Email: <a href="mailto:fariafernandoguajoaquim@gmail.com">fariafernandoguajoaquim@gmail.com</a></p>
+                <p>Telefone / WhatsApp: 868061707</p>
+                <p>Beira, Moçambique</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span id="ano-atual">2026</span> GuaTech — Faria Fernando Gua Joaquim. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
